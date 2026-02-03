@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <title>নীরব কথা সাহিত্য পত্রিকা</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body{
+            font-family: 'Noto Serif Bengali', serif;
+            margin: 0;
+            background: #f7f4ef;
+            color: #2c2c2c;
+        }
+        header{
+            background: #1f1f1f;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        nav{
+            background: #333;
+            text-align: center;
+            padding: 10px;
+        }
+        nav a{
+            color: white;
+            margin: 0 12px;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        section{
+            padding: 30px;
+            max-width: 900px;
+            margin: auto;
+        }
+        footer{
+            background: #1f1f1f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+        .card{
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid #6b4e16;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>নীরব কথা সাহিত্য পত্রিকা</h1>
+    <p>শব্দের নীরব উচ্চারণ</p>
+</header>
+
+<nav>
+    <a href="#">হোম</a>
+    <a href="#">আমাদের কথা</a>
+    <a href="#">সাহিত্য</a>
+    <a href="#">সংখ্যা</a>
+    <a href="#">বিজ্ঞাপন</a>
+    <a href="#">লেখা পাঠান</a>
+    <a href="#">যোগাযোগ</a>
+</nav>
+
+<section>
+    <div class="card">
+        <h2>স্বাগতম</h2>
+        <p>
+            নীরব কথা সাহিত্য পত্রিকা একটি স্বাধীন সাহিত্যভিত্তিক ই-ম্যাগাজিন,
+            যেখানে কবিতা, গল্প, প্রবন্ধ ও চিন্তার স্বাধীন প্রকাশ ঘটে।
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>সাম্প্রতিক লেখা</h2>
+        <p>✦ শিরোনাম – লেখকের নাম</p>
+        <p>✦ শিরোনাম – লেখকের নাম</p>
+    </div>
+
+    <div class="card">
+        <h2>ঘোষণা</h2>
+        <p>
+            আগামী সংখ্যার জন্য লেখা আহ্বান করা হচ্ছে।
+        </p>
+    </div>
+</section>
+
+<footer>
+    © ২০২৬ | নীরব কথা সাহিত্য পত্রিকা
+</footer>
+
+</body>
+</html>
